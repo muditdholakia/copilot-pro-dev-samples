@@ -24,7 +24,7 @@
         "@types/node": "^18.11.9",
         "typescript": "^4.1.6",
          "@microsoft/typespec-m365-copilot": "1.0.0-rc.1",
-    "@typespec/compiler": "1.0.0-rc.1",
+    "@typespec/compiler": "1.19.0",
     "@typespec/http": "1.0.0-rc.1",
     "@typespec/openapi": "1.0.0-rc.1",
     "@typespec/openapi3": "1.0.0-rc.1"
